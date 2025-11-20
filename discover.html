@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hendricks Baker- Hendricks's Page</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #3498db;
+            --text-color: #2c3e50;
+            --light-bg: #f8f9fa;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-bg);
+        }
+
+        nav {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: all 0.3s ease;
+        }
+
+        nav ul {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            list-style: none;
+            padding: 0 1rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: 500;
+            position: relative;
+            padding: 0.5rem 0;
+            transition: color 0.3s ease;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-color);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 4rem auto 2rem;
+            padding: 0 1rem;
+        }
+
+        main > h1 {
+            color: var(--primary-color);
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .section-container {
+            background: var(--white);
+            padding: 2rem;
+            margin: 2rem auto;
+            max-width: 800px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-container h2 {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            margin-top: 0;
+        }
+
+        .section-container p {
+            color: var(--text-color);
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-images {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .section-images img {
+            max-width: 280px;
+            height: auto;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        footer {
+            background: var(--primary-color);
+            color: var(--white);
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+                flex-wrap: wrap;
+            }
+
+            main > h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Menu (same on all pages) -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="discover.html">Discover UMD</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="career.html">Career</a></li>
+            <li><a href="game.html">Game</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <h1>Discover UMD</h1>
+
+        <section class="section-container">
+            <h2>UMD and Duluth</h2>
+            <p> I chose UMD for a variety of reasons. I like that there were smaller class sizes which I feel helps me get a better understanding since things can be more hands-on. Also, after coming to the admitted student day and learning about the school it felt like it would be a good fit for me. UMD was also the perfect distance from home where I could be far enough to start my own life but also close enough where it's easy to visit for a weekend. <!-- Add your first paragraph about UMD and Duluth here --></p>
+            <p>  Another one of the main reasons I chose UMD was the location Duluth. I like the fact that you have the advantages of a bigger city including stores, restaurants, and businesses. Being outdoors is also important to me and the area surrounding Duluth has some of the best nature areas in the state. <!-- Add your second paragraph about UMD and Duluth here --></p>
+            <div class="section-images">
+                <img src="images/duluth pic 1.jpeg" alt="Duluth Picture 1">
+                <img src="images/duluth pic 2.jpeg" alt="Duluth Picture 2">
+            </div>
+            <h3 style="color: var(--primary-color); font-size: 1.3rem; margin-top: 2rem; margin-bottom: 1rem;">UMD Discovery Video</h3>
+            <div style="display: flex; justify-content: center; margin-top: 1.5rem;">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/vtJL0Pku_Aw?si=_JrvmJQRss0bAQ3c&amp;start=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section class="section-container">
+            <h2>UMD Experience</h2>
+            <p> One experience I had on campus was during welcome week at the poker event. I went with one of the people I knew up here from my home town back in Champlin and we met a group of guys. They are all some of my best friends now and we still do stuff together.
+<!-- Add your UMD experience paragraph here --></p>
+        </section>
+    </main>
+
+    <!-- Footer (same on all pages) -->
+    <footer>
+        <p>&copy; 2025 Hendricks Baker. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
